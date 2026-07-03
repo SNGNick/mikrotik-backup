@@ -367,7 +367,7 @@ office_ed25519.pub
 
 ```text
 /user add name=backup group=full
-/user ssh-keys import user=backup public-key-file=id_ed25519.pub
+/user ssh-keys import user=backup public-key-file=office_ed25519.pub
 ```
 
 ---
