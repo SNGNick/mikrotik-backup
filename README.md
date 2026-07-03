@@ -349,12 +349,19 @@ WantedBy=timers.target
 # Создание SSH-ключей
 
 Создать ключ:
-
+###Linux
 ```bash
-ssh-keygen -t ed25519
+ssh-keygen -t ed25519 -f ~/.ssh/office_ed25519
 ```
-
+###Windows PowerShell
+```PowerShell
+ssh-keygen -t ed25519 -f $env:USERPROFILE\.ssh\office_ed25519
+```
 Скопировать публичный ключ на RouterOS.
+###На MikroTik копируется только
+```
+office_ed25519.pub
+```
 
 Пример настройки пользователя:
 
