@@ -96,7 +96,7 @@
 Клонировать репозиторий:
 
 ```bash
-git clone https://github.com/<username>/mikrotik-backup.git
+git clone https://github.com/SNGNick/mikrotik-backup.git
 cd mikrotik-backup
 ```
 
