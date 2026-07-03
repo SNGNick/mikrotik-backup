@@ -1,0 +1,16 @@
+routers:
+
+  - name: office
+    host: 192.168.32.11
+    device_type: mikrotik_routeros
+    credentials: office
+
+  - name: warehouse
+    host: 192.168.3.254
+    device_type: mikrotik_routeros
+    credentials: warehouse
+ 
+  - name: home18
+    host: 192.168.2.1
+    device_type: mikrotik_routeros
+    credentials: homename

@@ -1,0 +1,15 @@
+backup:
+  directory: backups
+  export_command: "/export terse hide-sensitive"
+
+git:
+  enabled: true
+  remote: origin
+  branch: main
+  commit_message: "Auto MikroTik backup"
+
+logging:
+  level: INFO
+  file: logs/backup.log
+
+workers: 5
