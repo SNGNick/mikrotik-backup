@@ -129,6 +129,10 @@ pip install -r requirements.txt
 ## Файл `.env`
 
 ```env
+cp env.example .env
+```
+
+```env
 ROUTER_ADMIN=admin
 ROUTER_PASSWORD=StrongPassword
 
