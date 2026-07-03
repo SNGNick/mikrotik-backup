@@ -1,6 +1,6 @@
 # MikroTik Backup
 
-> 🚀 Автоматическое резервное копирование конфигураций MikroTik с поддержкой многопоточности, Git и Telegram.
+> 🚀 Автоматическое резервное копирование конфигураций MikroTik с поддержкой многопоточности, Git для контроля изменений настроек роутеров и уведомления в Telegram.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![RouterOS](https://img.shields.io/badge/MikroTik-RouterOS-orange.svg)
